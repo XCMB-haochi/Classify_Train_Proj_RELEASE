@@ -1,0 +1,48 @@
+# Python缓存文件
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 模型文件
+*.h5
+*.tflite
+*.pb
+*.onnx
+saved_model/
+
+# 数据和日志文件
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.log
+*.csv
+*.json
+!data/processed_dataset/class_indices.json
+!data/processed_dataset/class_stats.json
+
+# IDE和编辑器文件
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 特定目录
+/my_dir/
+/combined_images/
+/0-99/
+
+# 训练生成的目录
+/train*/
+Train/*/processed_data/
+Train/*/checkpoints/
+Train/*/__pycache__/
+models/*/logs/
+
+# 特定文件
+new.py
+eve2.py
+
+# 系统文件
+.DS_Store
+Thumbs.db
